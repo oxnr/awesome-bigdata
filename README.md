@@ -170,6 +170,7 @@ Your contributions are always welcome!
 * [MongoDB](https://www.mongodb.com/) - Document-oriented database system.
 * [RavenDB](https://ravendb.net/) - A transactional, open-source Document Database.
 * [RethinkDB](https://rethinkdb.com/) - document database that supports queries like table joins and group by.
+* [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 17M+ structured CSV datasets via REST API and MCP.
 
 ## Key Map Data Model
 
