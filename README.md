@@ -381,6 +381,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 
 * [Chroma](https://www.trychroma.com/) - open-source embedding database for AI applications.
 * [Infinity](https://github.com/infiniflow/infinity) - AI-native database for hybrid vector, sparse vector, tensor, full-text, and structured search.
+* [Infino](https://github.com/infino-ai/infino) - open-source embedded library for BM25, vector and SQL search, with the index stored inside standard Parquet files on local disk or object storage.
 * [LanceDB](https://www.lancedb.com/) - open-source embedded vector database built on the Lance columnar format.
 * [Milvus](https://github.com/milvus-io/milvus) - open-source vector database for scalable similarity search.
 * [Qdrant](https://qdrant.tech/) - vector database and similarity search engine with REST, gRPC, and client SDKs.
