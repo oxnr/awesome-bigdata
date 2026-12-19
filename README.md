@@ -448,6 +448,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 * [Great Expectations](https://greatexpectations.io/) - open-source framework for validating, documenting, and testing data quality.
 * [market-data-sanity-checker](https://github.com/pacocartones/market-data-sanity-checker) - open-source CLI, TypeScript library and GitHub Action with 39 built-in data quality rules for daily market data (prices, volumes, splits, dividends, fundamentals), a 0-100 score and cross-source comparison.
 * [OpenLineage](https://openlineage.io/) - open standard and reference implementation for collecting lineage metadata from data pipelines.
+* [quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) - open-source Python 3.10+ CLI and offline stdio MCP server for exact-decimal .NET vs SQL Server rounding tie-outs across CSV/TSV/JSON batches, multiset duplicate-row reconciliation, and SHA-256/Ed25519 release artifact verification.
 * [Soda Core](https://docs.soda.io/soda-core/overview-main.html) - open-source Python library and CLI for data quality tests.
 
 ## Service Programming
