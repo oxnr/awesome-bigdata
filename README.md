@@ -689,6 +689,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 * [Count](https://count.co) - notebook-based anlytics and visualisation platform using SQL or drag-and-drop.
 * [DAC](https://github.com/bruin-data/dac) - dashboard-as-code tool defining dashboards in YAML and TSX, with a built-in semantic layer.
 * [datapine](https://www.datapine.com/) - self-service business intelligence tool in the cloud.
+* [DbSchema](https://dbschema.com/) - desktop SQL client and database design tool that draws ER diagrams from warehouses and databases such as Snowflake, Redshift, ClickHouse and Hive.
 * [Dekart](https://dekart.xyz/) - Large scale geospatial analytics for Google BigQuery based on Kepler.gl.
 * [GoodData](https://www.gooddata.com/) - platform for data products and embedded analytics.
 * [Improvado AI Agent](https://improvado.io/products/ai-agent) - Hosted marketing analytics for comparing campaign performance and building dashboards from connected advertising and analytics data.
