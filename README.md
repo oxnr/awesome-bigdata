@@ -698,6 +698,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 * [intermix.io](https://intermix.io/) - Performance Monitoring for Amazon Redshift
 * [Lightdash](https://github.com/lightdash/lightdash) - The open source Looker alternative built on dbt
 * [MAD Designer](https://github.com/mthomason/MAD) - open-source ad-hoc SQL query builder, banded report designer, and headless rendering engine for PostgreSQL, MySQL/MariaDB, SQL Server, and SQLite.
+* [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/) - searchable LinkedIn and Meta ad archive with weekly counts of distinct ads and median run times by advertiser.
 * [Metabase](https://github.com/metabase/metabase) - The simplest, fastest way to get business intelligence and analytics to everyone in your company.
 * [Microsoft](http://www.microsoft.com/en-us/server-cloud/solutions/business-intelligence/default.aspx) - business intelligence software and platform.
 * [Microstrategy](https://www.microstrategy.com/) - software platforms for business intelligence, mobile intelligence, and network applications.
