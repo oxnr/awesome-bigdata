@@ -433,6 +433,8 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 * [Pinterest Secor](https://github.com/pinterest/secor) - is a service implementing Kafka log persistance.
 * [Linkedin Gobblin](https://github.com/linkedin/gobblin) - linkedin's universal data ingestion framework.
 * [Skizze](https://github.com/skizzehq/skizze) - sketch data store to deal with all problems around counting and sketching using probabilistic data-structures.
+* [SpecStream](https://specstream.ai/extract-api) - live web extraction and search API for ingesting structured web data with source URLs.
+* [SpecStream](https://specstream.ai/extract-api) - live web extraction and search API for ingesting structured web data with source URLs.
 * [StreamSets Data Collector](https://github.com/streamsets/datacollector) - continuous big data ingest infrastructure with a simple to use IDE.
 * [Alooma](https://www.alooma.com/integrations/mysql) - data pipeline as a service enabling moving data sources such as MySQL into data warehouses.
 * [RudderStack](https://github.com/rudderlabs/rudder-server) - an open source customer data infrastructure (segment, mParticle  alternative) written in go.
