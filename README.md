@@ -708,6 +708,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 * [Numeracy](https://numeracy.co/) - Fast, clean SQL client and business intelligence.
 * [Pentaho](http://www.pentaho.com/) - business intelligence platform.
 * [Qlik](http://www.qlik.com/us/) - business intelligence and analytics platform.
+* [QueryGlow](https://queryglow.com/) - self-hosted web SQL client for browsing and querying TimescaleDB, CockroachDB and PostgreSQL databases.
 * [Query.me](https://query.me/) - collaborative SQL notebooks for querying, scheduling, and sharing reporting workflows.
 * [Redash](https://redash.io/) - Open source business intelligence platform, supporting multiple data sources and planned queries.
 * [Datapallas](https://datapallas.com/) - BI and data platform with AI exploration, dashboards, and pixel-perfect report generation; formerly ReportBurster.
