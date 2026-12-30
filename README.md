@@ -365,6 +365,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 * [Opteryx](https://opteryx.app/) - hosted single-node SQL engine that queries Parquet and JSONL files where they live (GCS, S3, HTTP), with Iceberg and PostgreSQL sources.
 * [PipelineDB](https://www.pipelinedb.com/) - an open-source relational database that runs SQL queries continuously on streams, incrementally storing results in tables.
 * [Pivotal HDB](https://pivotal.io/pivotal-hdb) - SQL-like data warehouse system for Hadoop.
+* [QueryFlux](https://github.com/lakeops-org/queryflux) - open-source SQL proxy and router written in Rust that puts one endpoint in front of Trino, DuckDB, StarRocks, Athena, ClickHouse, and other engines, and translates between SQL dialects.
 * [rawquery](https://rawquery.dev/) - managed lakehouse query service using DuckDB over Apache Iceberg tables on object storage.
 * [RainstorDB](http://rainstor.com/products/rainstor-database/) - database for storing petabyte-scale volumes of structured and semi-structured data.
 * [Spark Catalyst](https://github.com/apache/spark/tree/master/sql) - is a Query Optimization Framework for Spark and Shark.
