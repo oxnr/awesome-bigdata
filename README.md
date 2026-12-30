@@ -158,6 +158,7 @@ Your contributions are always welcome!
 ## Distributed Tracing Platform
 
 * [Jaeger](https://www.jaegertracing.io/) - Jaeger: open source, distributed tracing platform for monitor and troubleshoot workflows in complex distributed systems
+* [LogBrew](https://logbrew.co) - hosted distributed tracing, error tracking, and log management platform with native OpenTelemetry OTLP ingest, a CLI, and an MCP server, plus a generous free tier with 50M trace spans, 50 GB of logs, 50 GB of metrics, and 100k errors a month.
 * [Zipkin](https://zipkin.io/) - Zipkin is a distributed tracing system. It helps gather timing data needed to troubleshoot latency problems in service architectures. Features include both the collection and lookup of this data.
 ## Document Data Model
 
