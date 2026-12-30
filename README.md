@@ -251,6 +251,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 * [Neo4j](https://neo4j.com/) - graph database written entirely in Java.
 * [OrientDB](http://orientdb.com/) - document and graph database.
 * [Phoebus](https://github.com/xslogic/phoebus) - framework for large scale graph processing.
+* [TerminusDB](https://github.com/terminusdb/terminusdb) - the open-source knowledge graph database with git-like version control.
 * [Titan](http://thinkaurelius.github.io/titan/) - distributed graph database, built over Cassandra.
 
 
