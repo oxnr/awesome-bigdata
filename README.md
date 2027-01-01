@@ -699,6 +699,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 * [Dekart](https://dekart.xyz/) - Large scale geospatial analytics for Google BigQuery based on Kepler.gl.
 * [FinHot](https://finhot.wangdada8208.xyz/en) - free, anonymous read-only bilingual (EN/ZH) financial and tech market intelligence platform with clustered hot topics, daily/weekly/monthly briefings, REST API v1 (OpenAPI 3.1), bilingual RSS feeds, and a zero-key remote MCP server.
 * [GoodData](https://www.gooddata.com/) - platform for data products and embedded analytics.
+* [hypequery](https://hypequery.com) - open-source semantic layer for ClickHouse: define metrics and tenant rules once in TypeScript or Python (beta), then use them in APIs, dashboards and AI agents.
 * [Improvado AI Agent](https://improvado.io/products/ai-agent) - Hosted marketing analytics for comparing campaign performance and building dashboards from connected advertising and analytics data.
 * [Jaspersoft](https://www.jaspersoft.com/) - powerful business intelligence suite.
 * [Jedox Palo](https://www.jedox.com/en/) - customisable Business Intelligence platform.
