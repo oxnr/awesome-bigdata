@@ -449,6 +449,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 * [DataKitchen Open Source Data Observability](https://docs.datakitchen.io/observability/get-started/) - open-source data observability for monitoring data journeys, data quality, and pipeline events.
 * [DataOps TestGen](https://github.com/DataKitchen/dataops-testgen) - open-source data quality tool that profiles tables, generates tests from the profiling results, and monitors freshness, volume, and schema, with a web UI.
 * [Dex](https://github.com/exmergo/dex) - open-source agent skills for analytics engineering that profile warehouse tables read-only, flag PII and grain problems, verify joins, and detect schema, volume, and grain drift in dbt projects.
+* [FeedLatch](https://github.com/kinglongxxx/feedlatch) - open-source JavaScript checks for repeated supplier CSV snapshots, missing SKUs, stockouts and large price changes before ingestion.
 * [Great Expectations](https://greatexpectations.io/) - open-source framework for validating, documenting, and testing data quality.
 * [LakeOps](https://lakeops.dev) - managed control plane for Apache Iceberg tables that monitors table health and runs compaction, snapshot expiry, manifest rewrites, and orphan file cleanup.
 * [market-data-sanity-checker](https://github.com/pacocartones/market-data-sanity-checker) - open-source CLI, TypeScript library and GitHub Action with 39 built-in data quality rules for daily market data (prices, volumes, splits, dividends, fundamentals), a 0-100 score and cross-source comparison.
