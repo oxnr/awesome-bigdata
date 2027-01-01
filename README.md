@@ -169,6 +169,7 @@ Your contributions are always welcome!
 * [MarkLogic](http://www.marklogic.com/) - Schema-agnostic Enterprise NoSQL database technology.
 * [Microsoft Azure DocumentDB](https://azure.microsoft.com/en-us/services/cosmos-db/) - NoSQL cloud database service with protocol support for MongoDB 
 * [MongoDB](https://www.mongodb.com/) - Document-oriented database system.
+* [OliviaDB](https://github.com/OliviaDB/oliviadb) - open-source hierarchical database that stores each record as a tree and reads it in one call, with serializable transactions and field-level access rules.
 * [RavenDB](https://ravendb.net/) - A transactional, open-source Document Database.
 * [RethinkDB](https://rethinkdb.com/) - document database that supports queries like table joins and group by.
 
