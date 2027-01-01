@@ -558,6 +558,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 * [Apache Sentry](http://incubator.apache.org/projects/sentry.html) - security module for data stored in Hadoop.
 * [BDA](https://github.com/kotobukki/BDA/) - The vulnerability detector for Hadoop and Spark
 * [FileShot](https://github.com/FileShot/FileShotZKE) - zero-knowledge encrypted file transfer for sharing large datasets.
+* [RowFence](https://github.com/NGrey9/rowfence) - local-first zero-dependency PostgreSQL and Supabase Row-Level Security (RLS) static policy auditor, 4x4 multi-tenant access matrix simulator, zero-downtime migration gate, and pgTAP test generator (Node.js 24, MIT).
 
 ## System Deployment
 
