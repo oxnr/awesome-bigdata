@@ -6,6 +6,8 @@ A curated list of awesome big data frameworks, resources and other awesomeness. 
 
 Your contributions are always welcome!
 
+You can also [search this list's GitHub repositories](https://browseawesome.com/lists/awesome-bigdata/) and filter them by language or last update.
+
 - [Awesome Big Data](#awesome-big-data)
   - [RDBMS](#rdbms)
   - [Frameworks](#frameworks)
