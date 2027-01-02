@@ -620,6 +620,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 * [Snowplow](https://github.com/snowplow/snowplow) - enterprise-strength web and event analytics, powered by Hadoop, Kinesis, Redshift and Postgres.
 * [SparkR](http://amplab-extras.github.io/SparkR-pkg/) - R frontend for Spark.
 * [Splunk](https://www.splunk.com/) - analyzer for machine-generated data.
+* [Sumlator](https://sumlator.com/) - free, zero-auth open web intelligence platform uniting 19.5M+ multi-source website rankings (9 independent sources & 238 countries), 9.0M+ deep-crawled raw web stack search (50,000+ tracked technologies & 126.1M backlinks), live security/AI-readiness API & MCP, and 44 CC BY 4.0 Parquet/CSV datasets (Zenodo DOI 10.5281/zenodo.25889301).
 * [Sumo Logic](https://www.sumologic.com/) - cloud based analyzer for machine-generated data.
 * [Substation](https://github.com/brexhq/substation) - Substation is a cloud native data pipeline and transformation toolkit written in Go.
 * [Talend](http://www.talend.com/products/big-data/) - unified open source environment for YARN, Hadoop, HBASE, Hive, HCatalog & Pig.
