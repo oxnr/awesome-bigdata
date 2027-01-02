@@ -606,6 +606,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 * [Gigasheet](https://www.gigasheet.com/) - cloud spreadsheet for exploring and analyzing large datasets.
 * [HASH](https://hash.ai) - open source simulation and visualization platform.
 * [Hermes](https://github.com/allegro/hermes) - asynchronous message broker built on top of Kafka.
+* [Heym](https://github.com/heymrun/heym) - self-hosted platform for AI agents and scheduled workflows that query BigQuery and ClickHouse, read files from S3, and search documents in Qdrant or pgvector, with a visual editor, traces, and evals.
 * [Hunk](https://www.splunk.com/en_us/download/hunk.html) - Splunk analytics for Hadoop.
 * [Indicative](https://www.indicative.com/) - Web & mobile analytics tool, with data warehouse (AWS, BigQuery) integration.
 * [Jupyter](https://jupyter.org/) - Notebook and project application for interactive data science and scientific computing across all programming languages.
